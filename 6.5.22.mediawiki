@@ -1,4 +1,6 @@
 
+[[/images/6.5.22_perfect_install_login.jpg|6.5.22 IRIX Login Screen]]
+
 ```
 
 
