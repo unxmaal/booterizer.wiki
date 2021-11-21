@@ -2,7 +2,7 @@ Welcome to the booterizer wiki!
 
 # Full Install Examples
 * [6.5.30]
-* [[6.5.22|full_install_6_5_22]]
+* [[6.5.22|Full Install Log]]
 * 5.3
 
 # Setup
