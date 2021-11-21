@@ -1,9 +1,10 @@
 Welcome to the booterizer wiki!
 
 # Full Install Examples
-* [6.5.30]
-* [[6.5.22|Full Install Log]]
-* 5.3
+* [[ install_6.5.30| Full Installation Log for 6.5.30 ]]
+* [[ install_6.5.22| Full Installation Log for 6.5.22 ]]
+* [[ 6.5.22| Temp ]]
+* [[ install_5.3| Full Installation Log for 5.3 ]]
 
 # Setup
 ## Using Vagrant of Linux
