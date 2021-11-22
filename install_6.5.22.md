@@ -4,6 +4,9 @@
 * IRIX 6.5.22 supported all current hardware, all legacy systems with R4000 CPU or better (except Crimson).
 
 
+[[/images/6.5.22_perfect_install_login.jpg|6.5.22 IRIX Login Screen]]
+
+==Full terminal output for a complete 6.5.22 installation on an Indigo2==
 
 ```
 
