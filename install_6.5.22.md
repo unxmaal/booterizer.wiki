@@ -1,5 +1,9 @@
+=IRIX 6.5.22+
 
-[[/images/6.5.22_perfect_install_login.jpg|6.5.22 IRIX Login Screen]]
+* IRIX 6.22 was released on November 2003
+* IRIX 6.5.22 supported all current hardware, all legacy systems with R4000 CPU or better (except Crimson).
+
+
 
 ```
 
